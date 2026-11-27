@@ -1,0 +1,12 @@
+{
+  "skills": [
+    "$demo-explainer"
+  ],
+  "task": "Edit the attached synthetic figure to make the visual hierarchy clearer. Keep the figure label and bars.",
+  "attachments": [
+    "figure.png"
+  ],
+  "operation": "image_edit",
+  "output": "edited-figure.png",
+  "workspace": "examples"
+}

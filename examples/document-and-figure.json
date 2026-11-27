@@ -1,0 +1,14 @@
+{
+  "skills": [
+    "$demo-explainer"
+  ],
+  "task": "Explain this synthetic manuscript in Chinese in under 150 words. Explicitly state the participant count and duration from the manuscript, revision code from the PDF, and the figure label from the image. Add two concrete suggestions for improving this figure.",
+  "attachments": [
+    "sample-manuscript.docx",
+    "supplement.pdf",
+    "figure.png"
+  ],
+  "workspace": "examples",
+  "model": "gemini-flash-lite-latest",
+  "required_text": ["137", "19", "Q72M", "ZEBRA-64"]
+}

@@ -1,0 +1,7 @@
+{
+  "workspace": "examples",
+  "skills": ["$demo-explainer"],
+  "task": "用一句中文准确报出这三个合成数字及其关系：从 10 增至 25，绝对增量是 15 人。",
+  "model": "gemini-flash-lite-latest",
+  "required_text": ["10", "25", "15"]
+}

@@ -1,0 +1,18 @@
+{
+  "skills": [
+    "$nan-paper-polish"
+  ],
+  "task": "Use the selected Skill on this synthetic Discussion paragraph. Return the clean corrected paragraph and original-to-revised reasons. Keep the sample size, LaTeX citation, and the association: In a cohort of 116 adults, there was an association between walking and sleep duration \\cite{synth116}. The two variables walking and sleep duration were examined in relation to one another. Use Chinese for explanations.",
+  "refs": [
+    "nan-paper-polish:references/diagnostic-protocols.md",
+    "nan-paper-polish:references/revision-framework.md",
+    "nan-paper-polish:references/meaning-integrity.md",
+    "nan-paper-polish:references/output-contract.md",
+    "nan-paper-polish:references/rhetoric-diagnostics.md",
+    "nan-paper-polish:references/flow-diagnostics.md",
+    "nan-paper-polish:references/clarity-diagnostics.md",
+    "nan-paper-polish:references/epistemic-diagnostics.md",
+    "nan-paper-polish:references/consistency-diagnostics.md",
+    "nan-paper-polish:references/section-guides.md"
+  ]
+}
